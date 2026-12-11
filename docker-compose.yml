@@ -1,0 +1,53 @@
+# Local try-out only (not for production): MySQL 8 + PHP 8.2 Apache on http://localhost:8090
+#   1. cp config.sample.php config.php   (it reads the DB_* and BASE_URL values below from the environment)
+#   2. docker compose up -d
+#   3. Open http://localhost:8090 and create an account.
+# The database is created from schema.sql the first time the db container starts (its data lives in the db-data volume).
+# Change the passwords below before using this anywhere other than your own machine.
+services:
+  db:
+    image: mysql:8.0
+    environment:
+      MYSQL_DATABASE: smartmeet
+      MYSQL_USER: smartmeet
+      MYSQL_PASSWORD: smartmeet-dev-only
+      MYSQL_ROOT_PASSWORD: root-dev-only
+    volumes:
+      - ./schema.sql:/docker-entrypoint-initdb.d/01-schema.sql:ro
+      - db-data:/var/lib/mysql
+    # Ready only when the schema is in place: query the users table over TCP. During first-start init the
+    # entrypoint's temporary server listens on the socket only, so this cannot pass before schema.sql has run.
+    healthcheck:
+      test: ["CMD", "mysql", "-h", "127.0.0.1", "-usmartmeet", "-psmartmeet-dev-only", "smartmeet", "-e", "SELECT 1 FROM users LIMIT 1"]
+      interval: 5s
+      timeout: 3s
+      retries: 30
+
+  web:
+    image: php:8.2-apache
+    depends_on:
+      db:
+        condition: service_healthy
+    ports: ["8090:80"]
+    volumes:
+      - ./:/var/www/html
+    environment:
+      DB_HOST: db
+      DB_NAME: smartmeet
+      DB_USER: smartmeet
+      DB_PASS: smartmeet-dev-only
+      BASE_URL: http://localhost:8090
+    # Installs the PHP extensions (pdo_mysql, gd for profile photos), enables mod_rewrite and AllowOverride,
+    # then starts Apache. Takes a minute on the first start.
+    command: >
+      bash -c "apt-get update -qq && apt-get install -y -qq libjpeg62-turbo-dev libpng-dev libwebp-dev >/dev/null &&
+      docker-php-ext-configure gd --with-jpeg --with-webp >/dev/null &&
+      docker-php-ext-install gd pdo_mysql >/dev/null &&
+      a2enmod rewrite >/dev/null &&
+      sed -i 's/AllowOverride None/AllowOverride All/g' /etc/apache2/apache2.conf &&
+      mkdir -p /var/www/html/storage/sessions /var/www/html/storage/avatars &&
+      chown -R www-data:www-data /var/www/html/storage &&
+      apache2-foreground"
+
+volumes:
+  db-data:

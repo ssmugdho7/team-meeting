@@ -1,0 +1,26 @@
+# SmartMeet: Apache (cPanel, shared hosting or any Apache 2.4 with mod_rewrite and AllowOverride All).
+Options -Indexes
+DirectoryIndex index.php
+
+# Never serve configuration, schema, dependency manifests, licence or documentation files.
+<FilesMatch "^(config\.php|config\.sample\.php|schema\.sql|composer\.(json|lock)|\.env(\..*)?|docker-compose\.yml|LICENSE|.*\.md)$">
+  Require all denied
+</FilesMatch>
+
+RewriteEngine On
+RewriteBase /
+
+# Optional: force HTTPS. Uncomment after the certificate works, and set base_url in config.php to https://.
+# RewriteCond %{HTTPS} off
+# RewriteCond %{HTTP_HOST} .
+# RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [R=301,L]
+
+# Private folders and direct access to PHP files under pages/ and api/ (they are only reached through index.php).
+RewriteRule ^(app|storage|migrations|vendor|tests|bin|docs|\.git)(/|$) - [F,L]
+RewriteCond %{REQUEST_FILENAME} -f
+RewriteRule ^(pages|api)/ - [F,L]
+
+# Static files (assets/, avatar images) are served directly; everything else goes to the router.
+RewriteCond %{REQUEST_FILENAME} -f
+RewriteRule ^ - [L]
+RewriteRule ^ index.php [QSA,L]

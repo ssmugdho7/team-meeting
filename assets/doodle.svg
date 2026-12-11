@@ -1,0 +1,69 @@
+<svg class="doodle" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 400" aria-hidden="true" focusable="false">
+<path class="d-blob" d="M70 70 C140 10 330 0 440 40 C520 70 530 200 490 290 C450 380 250 400 140 370 C40 345 -10 250 20 170 C35 120 45 95 70 70Z"/>
+<path class="d-spark" style="--d:0.0s" d="M30 51 L30 69 M21 60 L39 60"/>
+<path class="d-spark" style="--d:0.7s" d="M500 172 L500 188 M492 180 L508 180"/>
+<path class="d-spark" style="--d:1.4s" d="M36 323 L36 337 M29 330 L43 330"/>
+<path class="d-spark" style="--d:2.1s" d="M250 12 L250 24 M244 18 L256 18"/>
+<g class="d-float">
+<path class="d-frame" d="M58.0 47.3 C194.0 45.1 348.0 50.1 462.0 46.3 Q480.0 48.0 480.1 66.0 C481.0 143.2 476.7 238.4 480.0 302.0 Q480.0 320.0 462.0 319.1 C326.0 321.2 172.0 316.8 58.0 319.2 Q40.0 320.0 39.8 302.0 C39.8 224.8 40.0 129.6 39.4 66.0 Q40.0 48.0 58.0 48.0Z"/>
+<path class="d-ink" d="M44 78 C160 75 330 81 476 77"/>
+<circle cx="62" cy="63" r="4.5" fill="#ff6b6b" class="d-dot"/>
+<circle cx="78" cy="63" r="4.5" fill="#ffc145" class="d-dot"/>
+<circle cx="94" cy="63" r="4.5" fill="#3ecf8e" class="d-dot"/>
+<path class="d-ink d-thin" d="M400 63 C420 62 440 64 458 63"/>
+<path class="d-tile d-tile-a" d="M70.0 90.4 C125.9 89.8 193.8 91.7 240.0 89.7 Q252.0 90.0 252.7 102.0 C252.2 125.7 251.5 161.4 251.7 180.0 Q252.0 192.0 240.0 191.5 C184.1 192.4 116.2 190.0 70.0 192.4 Q58.0 192.0 57.6 180.0 C56.7 156.3 59.9 120.6 57.8 102.0 Q58.0 90.0 70.0 90.0Z"/>
+<path class="d-tile d-tile-b" d="M280.0 90.1 C335.9 87.3 403.8 90.3 450.0 89.2 Q462.0 90.0 462.3 102.0 C463.3 125.7 460.0 161.4 462.1 180.0 Q462.0 192.0 450.0 191.9 C394.1 192.9 326.2 191.3 280.0 192.3 Q268.0 192.0 267.6 180.0 C266.7 156.3 269.6 120.6 268.5 102.0 Q268.0 90.0 280.0 90.0Z"/>
+<path class="d-tile d-tile-c" d="M70.0 204.6 C125.9 201.9 193.8 206.8 240.0 202.9 Q252.0 204.0 251.9 216.0 C254.2 239.7 249.5 275.4 252.0 294.0 Q252.0 306.0 240.0 305.4 C184.1 308.0 116.2 305.2 70.0 306.1 Q58.0 306.0 58.5 294.0 C56.0 270.3 60.0 234.6 58.1 216.0 Q58.0 204.0 70.0 204.0Z"/>
+<path class="d-tile d-tile-d" d="M280.0 204.2 C335.9 202.4 403.8 206.5 450.0 205.2 Q462.0 204.0 462.0 216.0 C464.0 239.7 459.3 275.4 462.3 294.0 Q462.0 306.0 450.0 306.2 C394.1 308.9 326.2 305.4 280.0 305.7 Q268.0 306.0 267.8 294.0 C267.0 270.3 268.2 234.6 267.9 216.0 Q268.0 204.0 280.0 204.0Z"/>
+<clipPath id="dclipA"><rect x="58" y="90" width="194" height="102" rx="12"/></clipPath>
+<clipPath id="dclipB"><rect x="268" y="90" width="194" height="102" rx="12"/></clipPath>
+<clipPath id="dclipC"><rect x="58" y="204" width="194" height="102" rx="12"/></clipPath>
+<clipPath id="dclipD"><rect x="268" y="204" width="194" height="102" rx="12"/></clipPath>
+<g clip-path="url(#dclipA)">
+<path class="d-shirt" d="M96 194 C100 166 118 160 140 160 C162 160 180 166 184 194"/><path class="d-skin" d="M139.2 109.0 C151.8 107.9 163.6 119.3 163.0 131.1 C162.4 144.7 152.7 154.7 140.9 155.0 C126.3 154.9 117.1 144.7 117.0 132.9 C117.8 119.3 127.3 109.9 140.0 109.0Z"/><path class="d-hair" d="M116 130 C114 102 160 96 164 126 C154 116 134 112 116 130Z"/>
+<g class="d-face"><circle cx="132" cy="134" r="2.6" class="d-eye"/><circle cx="148" cy="134" r="2.6" class="d-eye"/><path class="d-ink d-thin" d="M131 143 Q140 151 149 143"/><circle cx="125" cy="142" r="3.5" class="d-blush"/><circle cx="155" cy="142" r="3.5" class="d-blush"/></g>
+</g>
+<g class="d-wave"><path class="d-skinline" d="M176 176 C184 158 192 140 196 128"/><path class="d-skin" d="M197.7 111.0 C202.9 110.8 207.5 115.0 207.0 120.5 C206.6 125.0 203.0 128.6 197.7 129.0 C192.7 129.0 189.1 125.0 189.0 119.7 C188.4 115.0 193.0 110.9 198.0 111.0Z"/><path class="d-ink d-thin" d="M192 111 L190 102 M198 110 L198 100 M204 112 L207 103"/></g>
+<path class="d-ink d-thin d-motion" d="M216 106 q6 6 0 14 M224 102 q8 10 0 22"/>
+<g clip-path="url(#dclipB)">
+<path class="d-shirt" d="M312 196 C316 168 334 162 356 162 C378 162 396 168 400 196"/><path class="d-skin" d="M355.7 111.0 C368.9 112.1 379.5 121.3 379.0 134.0 C379.3 146.7 368.7 157.4 354.9 157.0 C344.3 157.7 333.9 146.7 333.0 134.7 C332.7 121.3 343.3 110.8 356.0 111.0Z"/><path class="d-hair d-hair-2" d="M333 130 C336 106 376 104 379 130 C366 120 346 120 333 130Z"/><path class="d-ink" d="M329 136 C326 94 386 94 383 136"/><rect x="323" y="128" width="11" height="18" rx="5" class="d-accent"/><rect x="378" y="128" width="11" height="18" rx="5" class="d-accent"/>
+<circle cx="348" cy="135" r="2.6" class="d-eye"/><circle cx="364" cy="135" r="2.6" class="d-eye"/><ellipse class="d-mouth" cx="356" cy="146" rx="5" ry="4"/>
+</g>
+<g class="d-talk"><path class="d-ink d-thin" d="M400 136 q7 8 0 16"/><path class="d-ink d-thin" d="M410 130 q11 14 0 28"/></g>
+<g clip-path="url(#dclipC)">
+<path class="d-cat" d="M116 306 C116 284 130 278 150 278 C170 278 184 284 184 306Z"/>
+<path class="d-cat" d="M124 264 L126 228 L142 240 C148 238 152 238 158 240 L174 228 L176 264 C176 282 124 282 124 264Z"/>
+<g class="d-blink"><ellipse cx="141" cy="257" rx="3" ry="4" class="d-eye"/><ellipse cx="159" cy="257" rx="3" ry="4" class="d-eye"/></g>
+<path class="d-ink d-thin" d="M147 264 L153 264 L150 267Z M150 267 q-4 5 -8 2 M150 267 q4 5 8 2 M136 264 L116 260 M136 268 L116 270 M164 264 L184 260 M164 268 L184 270"/>
+</g>
+<path class="d-tail" d="M194 302 C212 298 214 272 202 266"/>
+<g clip-path="url(#dclipD)">
+<path class="d-shirt" d="M296 310 C300 282 318 276 340 276 C362 276 380 282 384 310"/><path class="d-skin" d="M339.0 225.0 C353.0 223.9 362.0 235.3 363.0 247.3 C362.2 260.7 352.7 270.6 338.9 271.0 C326.1 270.2 316.0 260.7 317.0 247.7 C315.9 235.3 327.3 225.9 340.0 225.0Z"/><path class="d-hair d-hair-3" d="M315 254 C310 222 336 214 350 222 C370 220 370 248 365 254 C360 236 324 234 315 254Z"/>
+<path class="d-ink d-thin" d="M327 248 q5 -5 10 0 M343 248 q5 -5 10 0"/><path class="d-mouth-open" d="M331 257 Q340 270 349 257Z"/>
+</g>
+<g><path class="d-mug" d="M392 266 L394 298 Q394 304 400 304 L414 304 Q420 304 420 298 L422 266Z"/><path class="d-ink" d="M422 274 q12 0 10 12 q-2 8 -11 6"/></g>
+<g class="d-steam"><path class="d-ink d-thin" d="M400 260 q-5 -7 0 -13 q5 -7 0 -13"/><path class="d-ink d-thin" d="M412 260 q-5 -7 0 -13 q5 -7 0 -13"/></g>
+</g>
+<g class="d-bar">
+<path class="d-pill" d="M192.0 336.3 C233.0 333.7 296.0 336.9 328.0 335.6 Q350.0 336.0 349.8 358.0 C350.6 351.4 349.3 366.8 350.6 358.0 Q350.0 380.0 328.0 380.0 C287.0 381.5 224.0 377.5 192.0 379.5 Q170.0 380.0 169.8 358.0 C167.9 364.6 172.3 349.2 169.6 358.0 Q170.0 336.0 192.0 336.0Z"/>
+<circle cx="206" cy="358" r="13" class="d-btn"/><rect x="202.5" y="348" width="7" height="12" rx="3.5" class="d-ink" style="stroke-width:2"/><path class="d-ink d-thin" d="M199 357 Q206 368 213 357 M206 363 L206 368"/>
+<circle cx="246" cy="358" r="13" class="d-btn"/><path class="d-ink d-thin" d="M238 353 H250 V363 H238Z M250 356 L256 352 V364 L250 360"/>
+<rect x="272" y="345" width="56" height="26" rx="13" class="d-end"/><path d="M286 361 q14 -10 28 0" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+</g>
+<g class="d-bubble d-bub-1"><path class="d-bub" d="M174.0 3.0 C184.5 3.4 209.0 5.6 216.0 3.3 Q230.0 4.0 230.0 18.0 C230.6 16.6 228.6 29.2 230.5 26.0 Q230.0 40.0 216.0 40.4 C205.5 41.9 181.0 38.0 174.0 39.9 Q160.0 40.0 159.7 26.0 C159.0 27.4 161.6 14.8 160.3 18.0 Q160.0 4.0 174.0 4.0Z M180 39 L188 58 L196 39"/><text x="195.0" y="28.0" text-anchor="middle" class="d-text">hi!</text></g>
+<g class="d-bubble d-bub-3"><path class="d-bub" d="M414.0 11.7 C432.2 9.9 464.4 14.1 478.0 13.0 Q492.0 12.0 492.4 26.0 C494.1 24.6 491.1 37.2 492.2 34.0 Q492.0 48.0 478.0 47.7 C459.8 49.5 427.6 46.2 414.0 47.5 Q400.0 48.0 399.5 34.0 C398.1 35.4 401.0 22.8 400.2 26.0 Q400.0 12.0 414.0 12.0Z M412 47 L420 62 L428 47"/><text x="446.0" y="36.0" text-anchor="middle" class="d-text">ha ha</text></g>
+<g class="d-bubble d-bub-2"><path class="d-bub" d="M18.0 188.9 C29.2 186.4 54.4 190.4 62.0 189.0 Q76.0 188.0 76.5 202.0 C77.2 199.9 73.9 211.8 75.7 208.0 Q76.0 222.0 62.0 221.7 C50.8 222.9 25.6 220.7 18.0 222.4 Q4.0 222.0 4.3 208.0 C2.5 210.1 5.8 198.2 4.3 202.0 Q4.0 188.0 18.0 188.0Z M40 221 L48 236 L56 221"/><text x="40.0" y="211.0" text-anchor="middle" class="d-text">meow</text></g>
+<g class="d-clock"><circle cx="478" cy="300" r="30" class="d-clockface"/><path class="d-ink d-thin" d="M502.0 300.0 L506.0 300.0"/><path class="d-ink d-thin" d="M478.0 324.0 L478.0 328.0"/><path class="d-ink d-thin" d="M454.0 300.0 L450.0 300.0"/><path class="d-ink d-thin" d="M478.0 276.0 L478.0 272.0"/><path class="d-hand-h" d="M478 300 L478 285"/><path class="d-hand-m" d="M478 300 L478 278"/><circle cx="478" cy="300" r="3" class="d-eye"/></g>
+<g class="d-conf" style="--d:0.00s;--x:-8px"><path d="M110 20 q4 -5 8 0 q4 5 8 0" fill="none" stroke="var(--primary)" stroke-width="2.6" stroke-linecap="round"/></g>
+<g class="d-conf" style="--d:0.43s;--x:-8px"><rect x="140" y="34" width="8" height="4" rx="1.5" fill="#ff6b6b"/></g>
+<g class="d-conf" style="--d:0.86s;--x:8px"><rect x="260" y="6" width="8" height="4" rx="1.5" fill="#ffc145"/></g>
+<g class="d-conf" style="--d:1.29s;--x:-4px"><path d="M300 30 q4 -5 8 0 q4 5 8 0" fill="none" stroke="#3ecf8e" stroke-width="2.6" stroke-linecap="round"/></g>
+<g class="d-conf" style="--d:1.72s;--x:8px"><rect x="340" y="8" width="8" height="4" rx="1.5" fill="#b37bff"/></g>
+<g class="d-conf" style="--d:2.15s;--x:-4px"><rect x="370" y="26" width="8" height="4" rx="1.5" fill="#ff8fc7"/></g>
+<g class="d-conf" style="--d:2.58s;--x:8px"><path d="M90 44 q4 -5 8 0 q4 5 8 0" fill="none" stroke="var(--primary)" stroke-width="2.6" stroke-linecap="round"/></g>
+<g class="d-conf" style="--d:3.01s;--x:4px"><rect x="450" y="90" width="8" height="4" rx="1.5" fill="#ff6b6b"/></g>
+<g class="d-conf" style="--d:3.44s;--x:-8px"><rect x="28" y="120" width="8" height="4" rx="1.5" fill="#ffc145"/></g>
+<g class="d-conf" style="--d:3.87s;--x:8px"><path d="M500 240 q4 -5 8 0 q4 5 8 0" fill="none" stroke="#3ecf8e" stroke-width="2.6" stroke-linecap="round"/></g>
+<g class="d-conf" style="--d:0.30s;--x:8px"><rect x="230" y="36" width="8" height="4" rx="1.5" fill="#b37bff"/></g>
+<g class="d-conf" style="--d:0.73s;--x:8px"><rect x="30" y="270" width="8" height="4" rx="1.5" fill="#ff8fc7"/></g>
+</svg>

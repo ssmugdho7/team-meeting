@@ -1,0 +1,15 @@
+{
+    "name": "smartmeet/team-meeting",
+    "description": "SmartMeet: self-hosted video meetings in plain PHP",
+    "type": "project",
+    "license": "MIT",
+    "require": {
+        "firebase/php-jwt": "^7.2"
+    },
+    "config": {
+        "platform": {
+            "php": "8.2.0"
+        },
+        "allow-plugins": false
+    }
+}

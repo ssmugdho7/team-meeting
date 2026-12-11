@@ -1,0 +1,25 @@
+# Secrets and real settings: never commit these
+config.php
+*.local.php
+.env
+.env.*
+turn-cache/
+
+# Runtime data. Everything under storage/ stays out of git except the Apache guard and the folder placeholders.
+storage/*
+!storage/*/
+storage/*/*
+!storage/.htaccess
+!storage/*/.htaccess
+!storage/*/.gitkeep
+
+# Logs and dependency folders
+error_log
+*.log
+node_modules/
+
+# OS and editor noise
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

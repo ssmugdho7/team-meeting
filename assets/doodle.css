@@ -1,0 +1,76 @@
+/* SmartMeet doodles — hand-drawn video-call scene (assets/doodle.svg, inlined) + mini auth accent.
+ * Theme-aware via the shared tokens. Only transform/opacity animate (GPU-friendly); all motion stops under
+ * prefers-reduced-motion and while the page is hidden (.doodle-paused set by an inline script). */
+.doodle { display: block; width: 100%; height: 100%; overflow: visible;
+  --ink: var(--text); --tint: var(--panel); }
+.doodle * { transform-box: fill-box; }
+.doodle path, .doodle circle, .doodle rect, .doodle ellipse { stroke-linecap: round; stroke-linejoin: round; }
+
+.d-blob { fill: color-mix(in srgb, var(--primary) 9%, transparent); }
+.d-ink { fill: none; stroke: var(--ink); stroke-width: 3; }
+.d-thin { stroke-width: 2.2; }
+.d-frame { fill: color-mix(in srgb, var(--panel) 92%, transparent); stroke: var(--ink); stroke-width: 3.2; }
+.d-dot { stroke: var(--ink); stroke-width: 1.6; }
+.d-tile { stroke: var(--ink); stroke-width: 2.6; }
+.d-tile-a { fill: color-mix(in srgb, var(--primary) 26%, var(--tint)); }
+.d-tile-b { fill: color-mix(in srgb, #3ecf8e 28%, var(--tint)); }
+.d-tile-c { fill: color-mix(in srgb, #ffc145 34%, var(--tint)); }
+.d-tile-d { fill: color-mix(in srgb, #b37bff 28%, var(--tint)); }
+.d-skin { fill: #ffd8b5; stroke: var(--ink); stroke-width: 2.6; }
+.d-skinline { fill: none; stroke: var(--ink); stroke-width: 9; }
+.d-wave .d-skinline { stroke: var(--ink); }
+.d-shirt { fill: color-mix(in srgb, var(--primary) 70%, #fff); stroke: var(--ink); stroke-width: 2.6; }
+.d-hair { fill: #4a3426; stroke: var(--ink); stroke-width: 2.4; }
+.d-hair-2 { fill: #f2b84b; }
+.d-hair-3 { fill: #2b2b3a; }
+.d-eye { fill: #1b2130; }
+.d-blush { fill: #ff8f8f; opacity: .55; }
+.d-mouth { fill: #c2414b; stroke: #1b2130; stroke-width: 1.8; }
+.d-mouth-open { fill: #c2414b; stroke: #1b2130; stroke-width: 2; }
+.d-accent { fill: var(--primary); stroke: var(--ink); stroke-width: 2; }
+.d-cat { fill: #f59f4a; stroke: var(--ink); stroke-width: 2.6; }
+.d-tail { fill: none; stroke: var(--ink); stroke-width: 3; }
+.d-mug { fill: #ff6b6b; stroke: var(--ink); stroke-width: 2.6; }
+.d-pill { fill: color-mix(in srgb, var(--panel) 92%, transparent); stroke: var(--ink); stroke-width: 2.6; }
+.d-btn { fill: color-mix(in srgb, var(--muted) 18%, var(--panel)); stroke: var(--ink); stroke-width: 2; }
+.d-end { fill: #e5484d; stroke: var(--ink); stroke-width: 2; }
+.d-bub { fill: var(--panel); stroke: var(--ink); stroke-width: 2.6; }
+.d-text { fill: var(--ink); font: 700 17px/1 "Comic Sans MS", "Chalkboard SE", "Marker Felt", "Segoe Print", ui-rounded, cursive; }
+.d-clockface { fill: color-mix(in srgb, #ffc145 40%, var(--panel)); stroke: var(--ink); stroke-width: 3; }
+.d-hand-h, .d-hand-m { fill: none; stroke: var(--ink); stroke-width: 3.2; stroke-linecap: round; }
+.d-hand-m { stroke-width: 2.4; }
+.d-spark { fill: none; stroke: var(--primary); stroke-width: 2.6; }
+
+@media (prefers-reduced-motion: no-preference) {
+  .d-float { animation: d-float 6s ease-in-out infinite; transform-box: view-box; }
+  .d-wave { transform-origin: 0% 100%; animation: d-wave 1.6s ease-in-out infinite; }
+  .d-motion { animation: d-fade 1.6s ease-in-out infinite; }
+  .d-talk { transform-origin: 0% 50%; animation: d-talk 1.1s ease-in-out infinite; }
+  .d-mouth { transform-origin: 50% 50%; animation: d-mouth .55s ease-in-out infinite alternate; }
+  .d-blink { transform-origin: 50% 50%; animation: d-blink 4.2s ease-in-out infinite; }
+  .d-tail { transform-origin: 0% 100%; animation: d-tail 2.4s ease-in-out infinite; }
+  .d-steam { animation: d-steam 2.6s ease-in-out infinite; }
+  .d-bubble { transform-origin: 30% 100%; animation: d-pop 5.4s cubic-bezier(.34, 1.56, .64, 1) infinite both; }
+  .d-bub-2 { animation-delay: 1.8s; }
+  .d-bub-3 { animation-delay: 3.6s; }
+  .d-clock { transform-origin: 50% 50%; animation: d-bob 4s ease-in-out infinite; }
+  .d-hand-m { transform-origin: 50% 100%; animation: d-spin 6s linear infinite; }
+  .d-hand-h { transform-origin: 50% 100%; animation: d-spin 72s linear infinite; }
+  .d-conf { animation: d-conf 4s ease-in infinite; animation-delay: var(--d, 0s); }
+  .d-spark { transform-origin: 50% 50%; animation: d-twinkle 2.8s ease-in-out infinite; animation-delay: var(--d, 0s); }
+  .doodle-paused .doodle *, .doodle-paused.doodle * { animation-play-state: paused !important; }
+}
+@keyframes d-float { 50% { transform: translateY(-6px); } }
+@keyframes d-wave { 0%, 100% { transform: rotate(-6deg); } 50% { transform: rotate(16deg); } }
+@keyframes d-fade { 0%, 100% { opacity: .2; } 50% { opacity: 1; } }
+@keyframes d-talk { 0%, 100% { opacity: .25; transform: scale(.85); } 50% { opacity: 1; transform: scale(1.05); } }
+@keyframes d-mouth { from { transform: scaleY(.35); } to { transform: scaleY(1.1); } }
+@keyframes d-blink { 0%, 44%, 50%, 100% { transform: scaleY(1); } 47% { transform: scaleY(.1); } }
+@keyframes d-tail { 0%, 100% { transform: rotate(-8deg); } 50% { transform: rotate(10deg); } }
+@keyframes d-steam { 0% { transform: translateY(4px); opacity: 0; } 40% { opacity: .9; } 100% { transform: translateY(-8px); opacity: 0; } }
+@keyframes d-pop { 0% { transform: scale(0); opacity: 0; } 8%, 40% { transform: scale(1); opacity: 1; } 48%, 100% { transform: scale(.6); opacity: 0; } }
+@keyframes d-bob { 0%, 100% { transform: translateY(0) rotate(-4deg); } 50% { transform: translateY(-8px) rotate(4deg); } }
+@keyframes d-spin { to { transform: rotate(360deg); } }
+@keyframes d-conf { 0% { transform: translate(0, -14px) rotate(0); opacity: 0; } 15% { opacity: 1; }
+  80% { opacity: 1; } 100% { transform: translate(var(--x, 0), 34px) rotate(200deg); opacity: 0; } }
+@keyframes d-twinkle { 0%, 100% { transform: scale(.5) rotate(0); opacity: .35; } 50% { transform: scale(1.15) rotate(45deg); opacity: 1; } }

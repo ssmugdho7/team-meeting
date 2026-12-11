@@ -1,0 +1,12 @@
+<svg class="doodle auth-doodle" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 132 92" aria-hidden="true" focusable="false">
+<path class="d-blob" d="M14 30 C30 4 92 0 116 20 C136 38 130 76 102 86 C70 96 22 92 8 70 C0 56 4 42 14 30Z"/>
+<path class="d-tile d-tile-a" d="M14 24 C40 22 66 25 86 23 Q94 23 94 31 C95 46 93 60 94 72 Q94 80 86 80 C62 81 38 79 14 80 Q6 80 6 72 C5 58 7 42 6 31 Q6 23 14 24Z"/>
+<path class="d-shirt" d="M26 80 C28 66 38 62 50 62 C62 62 72 66 74 80"/>
+<path class="d-skin" d="M50 33 C58 33 63 39 63 46 C63 54 57 59 50 59 C42 59 37 53 37 46 C37 39 43 33 50 33Z"/>
+<path class="d-hair" d="M37 44 C36 30 64 28 63 44 C56 38 46 37 37 44Z"/>
+<g class="d-blink"><circle cx="45" cy="47" r="2" class="d-eye"/><circle cx="55" cy="47" r="2" class="d-eye"/></g>
+<path class="d-ink d-thin" d="M45 53 Q50 57 55 53"/>
+<g class="d-wave"><path class="d-skinline" d="M72 70 C76 60 80 52 82 46" style="stroke-width:6"/><path class="d-skin" d="M84 34 C89 34 92 38 92 42 C92 47 88 50 84 50 C79 50 76 46 76 42 C76 38 79 34 84 34Z"/></g>
+<g class="d-bubble"><path class="d-bub" d="M100 4 C110 3 120 4 126 5 Q130 5 130 10 C130 16 130 20 130 24 Q130 28 126 28 C118 29 110 28 104 28 L98 36 L99 28 Q96 28 96 24 C96 18 96 14 96 9 Q96 4 100 4Z"/><text x="113" y="21" text-anchor="middle" class="d-text" style="font-size:12px">hi!</text></g>
+<path class="d-spark" style="--d:.6s" d="M118 52 L118 62 M113 57 L123 57"/>
+</svg>
